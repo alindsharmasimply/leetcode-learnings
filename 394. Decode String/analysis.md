@@ -10,7 +10,7 @@
 * **Insight B:** 
 
 ## 4. The Pitfall Log
-* **Gotcha 1:** 
+* **Gotcha 1:** We need to pay attention that every time we push into the stack, we also reset the current count and string.
 * **Gotcha 2:** 
 
 ## 5. Deep-Dive References
